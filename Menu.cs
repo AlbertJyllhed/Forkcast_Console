@@ -15,7 +15,6 @@
 
         public static bool RunProgram()
         {
-            DisplayMenu();
             int choice = Input.GetInt();
             Console.Clear();
 
@@ -85,6 +84,18 @@
                 int index = random.Next(0, Recipes.Count);
                 weeklyRecipes.Add(Recipes[index]);
                 Console.WriteLine($"{i + 1}. {weeklyRecipes[i].Title}");
+            }
+
+            Console.Write("Do you want to inspect a recipe? (y/n)\n" +
+                "Please enter your answer: ");
+            bool inspect = Input.GetBool();
+
+            if (inspect)
+            {
+                Console.Write("Please enter a number to inspect a recipe: ");
+                int inspectIndex = Input.GetIndex(weeklyRecipes);
+
+                weeklyRecipes[inspectIndex].PrintRecipe();
             }
         }
 
