@@ -4,11 +4,19 @@
     {
         static void Main(string[] args)
         {
-            while (Menu.RunProgram())
+            bool runProgram = true;
+
+            while (runProgram)
             {
-                Console.WriteLine("Press enter to return to menu.");
-                Console.ReadKey();
-                Console.Clear();
+                Menu.DisplayMenu();
+                runProgram = Menu.RunProgram();
+
+                if (runProgram)
+                {
+                    Console.WriteLine("Press enter to return to menu.");
+                    Console.ReadKey();
+                    Console.Clear();
+                }
             }
         }
     }

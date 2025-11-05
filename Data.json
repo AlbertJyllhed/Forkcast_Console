@@ -1,0 +1,91 @@
+[
+  {
+    "Title": "Gröt",
+    "Categories": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "Ingredients": [
+      {
+        "Name": "Havre"
+      },
+      {
+        "Name": "Vatten"
+      },
+      {
+        "Name": "Salt"
+      }
+    ],
+    "Instructions": "Blanda havre och vatten och häll i lite salt, sen in i mikron."
+  },
+  {
+    "Title": "Spaghetti Carbonara",
+    "Categories": [
+      "Meat"
+    ],
+    "Ingredients": [
+      {
+        "Name": "Spaghetti"
+      },
+      {
+        "Name": "Bacon"
+      },
+      {
+        "Name": "Grädde"
+      },
+      {
+        "Name": "Ärtor"
+      },
+      {
+        "Name": "Peppar"
+      },
+      {
+        "Name": "Ägg"
+      }
+    ],
+    "Instructions": "Stek upp bacon i en stekpanna, koka spaghetti i en gryta. Sedan blanda i grädde och ärtor och till sist knäck ett ägg över och servera."
+  },
+  {
+    "Title": "Ärtsoppa",
+    "Categories": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "Ingredients": [
+      {
+        "Name": "Ärtor"
+      },
+      {
+        "Name": "Salt"
+      }
+    ],
+    "Instructions": "Koka ärtor tills det blir mos av det och sedan salta."
+  },
+  {
+    "Title": "Torskgratäng",
+    "Categories": [
+      "Fish"
+    ],
+    "Ingredients": [
+      {
+        "Name": "Torsk"
+      },
+      {
+        "Name": "Potatis"
+      },
+      {
+        "Name": "Grädde"
+      },
+      {
+        "Name": "Mjölk"
+      },
+      {
+        "Name": "Smör"
+      },
+      {
+        "Name": "Timjan"
+      }
+    ],
+    "Instructions": "Blanda ihop allt och in i ugnen."
+  }
+]
